@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "jsl",
+  "version": "1.0.0",
+  "name": "Just Simpler Loyalty",
+  "description": "Making Loyalty a single level enchantment like mending.",
+  "license": "GPL-3.0-or-later",
+  "environment": "*",
+  "depends": {
+    "minecraft": ">=1.21",
+    "fabric-api": "*"
+  },
+  "icon": "assets/jsl/icon.png"
+}

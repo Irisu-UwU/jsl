@@ -1,0 +1,17 @@
+modLoader = "lowcodefml"
+loaderVersion = "[1,)"
+license = "GPL-3.0-or-later"
+
+[[mods]]
+modId = "jsl"
+version = "1.0.0"
+displayName = "Just Simpler Loyalty"
+description = "Making Loyalty a single level enchantment like mending."
+logoFile = "assets/jsl/icon.png"
+
+[[dependencies.jsl]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21,)"
+ordering = "NONE"
+side = "BOTH"
